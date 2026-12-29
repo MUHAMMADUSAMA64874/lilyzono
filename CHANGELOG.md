@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **XLSX translations keep all lines on a page.** A blank or merged Page cell now continues the previous page. Labels such as `Page 1` and `Trang 1` also work.
+
 - **Tables in a Word translation stay on their page.** With a table under each page heading, all lines used to load onto the last page.
 
 ## [v0.16.0](https://github.com/lilyzono-world/lilyzono/tree/v0.16.0) — Lettering edited in the Dialogue tab
